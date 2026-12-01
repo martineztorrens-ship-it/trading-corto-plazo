@@ -21,7 +21,7 @@
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; min-height: 100vh; }
-  nav { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 0 32px; display: flex; align-items: center; justify-content: space-between; height: 60px; position: sticky; top: 0; z-index: 100; flex-wrap: wrap; gap: 8px; }
+  nav { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 0 32px; display: flex; align-items: center; justify-content: space-between; min-height: 60px; padding-top: 8px; padding-bottom: 8px; position: sticky; top: 0; z-index: 100; flex-wrap: wrap; gap: 8px; }
   .nav-brand { display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 700; color: var(--accent); letter-spacing: .5px; }
   .nav-brand span { color: var(--text); font-weight: 400; }
   .nav-tabs { display: flex; gap: 4px; }
@@ -163,7 +163,7 @@
     <button class="tab-btn active" onclick="showPage('p1', this)">🎯 Recomendación</button>
     <button class="tab-btn" onclick="showPage('p2', this)">📋 Historial</button>
   </div>
-  <div class="nav-date">🗓️ Martes, 1 de Diciembre de 2026 (mercado abierto) — 🔎 Revisión 1-dic: sin compra hoy · ✅ JD cerrada por stop @ $24.92 el 18-nov (-$802.00) · Cartera Real neta +$3,461.13, sin posiciones abiertas · SPY $739.9 / QQQ $670.8 (QQQ bajo su SMA200) · 🗓️ Anterior: Martes, 20 de Octubre de 2026 (~9:11 AM hora Guatemala, mercado abierto) —⏸️ Ciclo 20-oct: sin señal RSI(2) (SPY ≈71 · QQQ ≈56) · 👀 CLF en vigilancia (PEAD, decisión al cierre) · ⏸️ Ciclo 12-oct: sin señal de compra (SPY RSI2 65 · QQQ RSI2 23) · ✅ AAPL vendida @ $336.99 (+$2,214.00) · Cartera Real neta +$3,636.63 · 🔄 NUEVO MÉTODO: RSI(2) en SPY/QQQ + comprar después de buenos reportes · 🟢 SEÑAL DE COMPRA ACTIVA: SPY ~$761 · RPM cancelada · AYI cerrada por stop (-$307.60) · 🧾 AAPL comprada 300 @ $329.61 · ✅ SPY vendida @ $764.53 (+$97.00)</div>
+  <div class="nav-date">🗓️ Martes 1-dic-2026 · Sin compra hoy · Cartera Real +$3,461.13 · Sin posiciones abiertas</div>
 </nav>
 
 <!-- ════════════════════ PAGE 1: RECOMENDACIÓN ════════════════════ -->
